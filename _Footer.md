@@ -1,1 +1,1 @@
-I love github.
+A Project as documented on GitHub: Project boards on GitHub help you organize and prioritize your work. You can create project boards for specific feature work, comprehensive roadmaps, or even release checklists. With project boards, you have the flexibility to create customized workflows that suit your needs
