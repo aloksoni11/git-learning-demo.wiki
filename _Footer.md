@@ -2,4 +2,4 @@
 
 ### Project boards are made up of issues, pull requests, and notes that are categorized as cards in columns of your choosing. You can drag and drop or use keyboard shortcuts to reorder cards within a column, move cards from column to column, and change the order of columns.
 
-_### Project board cards contain relevant metadata for issues and pull requests, like labels, assignees, the status, and who opened it. You can view and make lightweight edits to issues and pull requests within your project board by clicking on the issue or pull request's title._
+### _Project board cards contain relevant metadata for issues and pull requests, like labels, assignees, the status, and who opened them. You can view and make lightweight edits to issues and pull requests within your project board by clicking on the issue or pull request's title._
